@@ -1,0 +1,59 @@
+0. BƯỚC LÀM NHÁP
+	Viết ra các chức năng muốn làm và vẽ nháp ERD hoàn chỉnh.
+I. TỔNG QUAN
+	1. Thông tin, lịch sử và phiên bản tài liệu
+	2. Giới thiệu hệ thống
+	3. Cơ chế phân quyền trong hệ thống
+
+II. SƠ ĐỒ ERD HOÀN CHỈNH CỦA TOÀN HỆ THỐNG
+	+ Vẽ lại sơ đồ ERD chuẩn cho toàn bộ hệ thống, phục vụ việc tạo database.
+
+III. CÁC ĐỐI TƯỢNG NGHIỆP VỤ CHÍNH
+	Danh sách các đối tượng , gồm các thuộc tính như sau:
+		+ Tên thuộc tính
+		+ Yêu cầu đối với thuộc tính
+		+ Các quy tắc nghiệp vụ cần áp dụng cho thuộc tính
+	==> Cần đặt tên chính xác cho các đối tượng cà các thuộc tính.
+
+Iv. CÁC LUỒNG CHÍNH TRONG HỆ THỐNG
+	Danh sách các luồng trong hệ thống, mỗi luông gồm:
+	+ Tên luồng
+	+ Đối tượng sử dụng luồng
+	+ Điều kiện sử dụng luồng
+	+ Dữ liệu đầu vào
+	+ Các bước cần thực hiện
+	+ Kết quả đầu ra	
+
+V. ĐẶC TẢ CHỨC NĂNG
+	Danh sách các chức năng, mỗi chức năng gồm:
+	+ Chức năng cho ai sử dụng
+	+ Tên chức năng
+	+ Mô tả chi tiết chức năng
+	+ Sơ đồ ERD liên quan đến chức năng.
+	+ Các quy tắc nghiệp vụ
+	+ Thuật toán để thực hiện chức năng (nếu có)
+
+
+VI. DANH SÁCH PAGE (dùng AI)
+	Dựa vào các dữ liệu phân tích phía trên, ta liệt kê danh sách page, gồm:
+	+ Tên page: home-page, review-page,...
+	+ URL
+	+ Dữ liệu đi kèm khi gọi page: phân trang, sắp xếp, loại thao tác,...
+	+ Các quyền có thể truy cập page
+	+ Các thành phần chính của page:
+		+ Tên thành phần, vd: chọn địa chỉ
+		+ Loại Component: Combobox
+		+ Điều kiện thảo mãn
+		+ Thẻ báo lỗi khi điều kiện không thỏa mãn
+
+VII. DANH SÁCH API (dùng AI)
+	Dựa vào các dữ liệu phân tích ở phía trên, ta liệt kê danh sách API, gồm:
+	+ Tên gọi, mục đích API
+	+ URL
+	+ Dữ liệu đi kèm khi gọi page: phân trang, sắp xếp, loại thao tác,...
+	+ Các quyền được phép truy cập API
+	+ Dữ liệu đầu vào
+	+ Điều kiện kiểm tra dữ liệu đầu vào
+	+ Thao tác mà API cần thực hiện
+	+ Dữ liệu trả về sau xử lý
+
